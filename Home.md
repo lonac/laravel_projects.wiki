@@ -1,1 +1,1 @@
-Welcome to the laravel_projects wiki!
+Welcome to the Search my church wiki!
